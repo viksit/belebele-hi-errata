@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "If you use this dataset or audit, please cite it using the metadata below."
+title: "Belebele-HI-Errata: Double-Blind Translation Audit and Errata for Meta facebook/belebele (hin_Deva)"
+type: dataset
+authors:
+  - family-names: Gaur
+    given-names: Viksit
+year: 2026
+repository-code: "https://github.com/viksit/belebele-hi-errata"
+url: "https://github.com/viksit/belebele-hi-errata"
+license: CC-BY-4.0
+keywords:
+  - belebele
+  - hindi
+  - hin_Deva
+  - benchmark-audit
+  - errata
+  - multilingual
+  - evaluation
+references:
+  - type: conference-paper
+    title: "The Belebele Benchmark: a Parallel Reading Comprehension Dataset in 122 Language Variants"
+    authors:
+      - family-names: Bandarkar
+        given-names: Lucas
+      - family-names: Liang
+        given-names: Davis
+      - family-names: Muller
+        given-names: Benjamin
+      - family-names: Artetxe
+        given-names: Mikel
+      - family-names: Shukla
+        given-names: Satya Narayan
+      - family-names: Husa
+        given-names: Donald
+      - family-names: Goyal
+        given-names: Naman
+      - family-names: Krishnan
+        given-names: Abhinandan
+      - family-names: Zettlemoyer
+        given-names: Luke
+      - family-names: Khabsa
+        given-names: Madian
+    year: 2024
+    doi: "10.18653/v1/2024.acl-long.44"
+    url: "https://aclanthology.org/2024.acl-long.44/"
